@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var color=['red','yellow','puple','white','black','pink','green','brown',5]
+        document.write(color.length+"<br>")
+
+        //methods of array
+        document.write(color.sort()+"<br>")
+
+        //reverse()
+        document.write(color.reverse()+"<br>")
+        //join ():return a list of the items of indexed array
+        document.write(color.join()+"<br>");
+
+        //pop():remove the last element of an array and returns of value
+        document.write(color.pop()+"<br>");
+        document.write(color.length()+"<br>")
+
+        //shift():remove the first element pf array and return value
+        document.write(color.shift()+"<br>")
+        document.write(color+"<br>")
+
+        //unshift(:it add the value of array in first element)
+        document.write(color.unshift("sevenmentor")+"<br>")
+        document.write(color +"<br>")
+        //push();
+        document.write(color.push("add value")+"<>br");
+        document.write(color+"<br")
+        //slice(start,end):
+        document.write(color.slice(2,6)+"<br>")
+        //aplice(start,count):
+        document.write(color.splice(0,5)+"<br>");
+        document.write(color+"<br>")
+
+
+        //serching
+        let num=[10,20,30,2,3,4,5,6,7,80,2,2,2,2,2]
+        //includ-check the value is exist or not answer given to the true and false
+        document.write(num.includes(30)+"<br>")
+
+
+        //indexOf(+return the first index)
+        document.write(num.indexOf(2)+"<br>")
+        //last inexOf-returns the last index
+        document.write(num.lastIndexOf(2)+"<br>")
+        //find-return fist matching element
+        document.write(num.find(a=>a<10)+"<br>")
+    
+
+        //findIndex():returs index of first match value
+        document.write(num.findIndex(n=>n>10)+"<br>")
+
+        //iterartion
+        //foreach :excute the function each and every element
+        let ary =[10,23,4,56,78,20,30]
+        console.log(ary)
+        ary.forEach(n=>console.log(n))
+        
+        //mao-create a new transfromed array
+        document.write(num.map(n=>n*2)+ "<br>")
+
+        //filter()-returns the matching elements
+        document.write(ary.filter(n=>n>10)+"<br>")
+
+        //reduce-reduce array to given a single value
+        document.write(ary.reduce((acc,n)=>acc+n,0)+"<br>")
+
+
+        //some=true if atleast one value is going to match
+        document.write(ary.some(n=>n>10) + "<br>")
+
+        //every()-true if all avlues going to match
+        document.write(ary.every(n=>n>1)   + "<br>")
+
+
+        
+
+        </script>
+</body>
+</html>
